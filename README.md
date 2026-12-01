@@ -13,7 +13,7 @@
 - [x] 과제 의도 분석 → [docs/00-why-this-assignment.md](docs/00-why-this-assignment.md)
 - [x] 실습 환경 세팅 기록 → [docs/01-setup-troubles.md](docs/01-setup-troubles.md)
 - [x] 결정 기록 시작 → [docs/decisions.md](docs/decisions.md)
-- [ ] 기획(PRD, 보안 항목 포함)
+- [x] 기획(PRD, 보안 항목 포함) → [docs/prd.md](docs/prd.md)
 - [ ] 실습 템플릿: 안내판(`CLAUDE.md`)과 규칙 파일(`rules/`)
 - [ ] 랩 화면: 실습 폴더 만들기, 왼쪽·오른쪽 동시 실행, 읽은 파일 표시, CLI 원문 보기·복사
 - [ ] 과제 본편: 원본 4요청 · 복사본 4요청 · 읽기와 규칙 준수 O/X
@@ -35,6 +35,7 @@
 |---|---|
 | [00 과제 의도](docs/00-why-this-assignment.md) | 왜 이 과제를 냈을까? 네 가지 질문을 교안 원문으로 짚기 |
 | [01 세팅 삽질 기록](docs/01-setup-troubles.md) | 내 PC의 지시 파일 레이어 때문에 실습 폴더를 세 곳에 만들어 본 이유 |
+| [PRD](docs/prd.md) | 과제 본편 설계와 랩 화면 · 규칙 · 보안 · 완성 기준 |
 | [결정 기록](docs/decisions.md) | 언제, 무엇을, 왜 정했는지 |
 | [보안 체크리스트](docs/security-checklist.md) | 공개 전에 확인할 항목 (문서 · 캡처, 랩 코드) |
 | [results/](results/README.md) | 캡처와 실행 기록을 모으는 폴더 |

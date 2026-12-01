@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>context-lab 화면 목업</title>
+<style>
+/* 목업 전용: 동작 없음. 실제 랩을 만든 뒤 캡처로 바꾼다. */
+:root {
+  --bg: #f5f6f4; --paper: #fff; --ink: #1d2422; --muted: #5b6662; --line: #d9dfdc;
+  --accent: #1f6f5c; --ok: #1f7a4a; --ok-soft: #e2f3e9; --gray-soft: #eceeed; --code: #eef1ef;
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141917; --paper: #1c2220; --ink: #e6ebe8; --muted: #a2aea9; --line: #2f3835;
+    --accent: #6cc4a8; --ok: #74d19c; --ok-soft: #1c2e24; --gray-soft: #262d2b; --code: #232a28;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); padding: 24px 16px 48px; line-height: 1.6; }
+.wrap { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+h1 { margin: 0; font-size: 22px; }
+.sub { margin: 0; color: var(--muted); font-size: 14px; }
+.note { font-size: 13px; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; padding: 8px 12px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+button { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); border-radius: 6px; padding: 6px 12px; cursor: default; }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--paper); font-weight: 700; }
+.label { font-size: 13px; color: var(--muted); }
+.input { flex: 1; min-width: 240px; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; color: var(--muted); background: var(--bg); }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 720px) { .cols { grid-template-columns: 1fr; } }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+.card h2 { margin: 0; font-size: 16px; display: flex; justify-content: space-between; gap: 8px; }
+.folder { font-size: 12px; color: var(--muted); font-weight: 400; font-family: Consolas, monospace; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 14px; }
+.row > b { width: 64px; color: var(--muted); font-weight: 600; flex: none; }
+.badge { border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 700; }
+.badge.o { background: var(--ok-soft); color: var(--ok); }
+.badge.x { background: var(--gray-soft); color: var(--muted); }
+code { font-family: Consolas, monospace; font-size: 13px; background: var(--code); padding: 1px 6px; border-radius: 4px; }
+.answer { background: var(--bg); border-radius: 6px; padding: 8px 10px; font-size: 13px; color: var(--muted); min-height: 64px; }
+.auto { font-size: 12px; color: var(--muted); }
+details summary { cursor: pointer; font-size: 14px; color: var(--accent); }
+pre { margin: 8px 0 0; background: var(--code); border-radius: 6px; padding: 8px; font-size: 12px; overflow-x: auto; }
+.cost { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.record { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>context-lab</h1>
+    <p class="sub">컨텍스트 엔지니어링 · 선택 실험실 — 화면 목업 (동작 없음)</p>
+  </div>
+  <p class="note">PRD 5절의 화면 요소를 배치만 해 본 목업입니다. 숫자와 답변은 예시입니다.</p>
+
+  <!-- 상단: 폴더 · 프리셋 · 요청 -->
+  <div class="bar">
+    <button type="button">실습 폴더 만들기</button>
+    <span class="label">프리셋</span>
+    <button type="button">요청 1 · 예습 요약</button>
+    <button type="button">요청 2 · 커밋 메시지</button>
+    <button type="button">요청 3 · 퀴즈</button>
+    <button type="button">무관 요청</button>
+  </div>
+  <div class="bar">
+    <span class="label">요청</span>
+    <span class="input">요청을 입력하세요 (2,000자까지)</span>
+    <button type="button" class="primary">양쪽 동시에 실행</button>
+  </div>
+
+  <!-- 결과 카드 2열 -->
+  <div class="cols">
+    <section class="card">
+      <h2>왼쪽: 안내판 있음 <span class="folder">…\my-work-practice</span></h2>
+      <div class="row"><b>읽기</b><span class="badge o">O</span><code>rules/quiz.md</code></div>
+      <div class="row"><b>규칙</b><button type="button">O</button><button type="button">X</button><button type="button">해당 없음</button>
+        <span class="auto">자동 체크(참고): 10문항 ✓ · ①~④ ✓</span></div>
+      <div class="answer">답변 미리보기…</div>
+      <details><summary>CLI 원문 보기</summary><pre>{"type":"assistant", … "name":"Read", "input":{"file_path":"rules/quiz.md"} …}</pre></details>
+      <div class="row"><button type="button">원문 복사</button><span class="cost">토큰 1,234 · 8.2초</span></div>
+    </section>
+
+    <section class="card">
+      <h2>오른쪽: 안내판 없음 <span class="folder">…\my-work-practice-no-guide</span></h2>
+      <div class="row"><b>읽기</b><span class="badge x">X</span><span class="auto">(호출 없음)</span></div>
+      <div class="row"><b>규칙</b><button type="button">O</button><button type="button">X</button><button type="button">해당 없음</button>
+        <span class="auto">자동 체크(참고): 10문항 ✗</span></div>
+      <div class="answer">답변 미리보기…</div>
+      <details><summary>CLI 원문 보기</summary><pre>{"type":"assistant", … (Read 호출 없음) …}</pre></details>
+      <div class="row"><button type="button">원문 복사</button><span class="cost">토큰 987 · 6.1초</span></div>
+    </section>
+  </div>
+
+  <!-- 하단: 기록표 -->
+  <div class="record">
+    <button type="button" class="primary">README용 기록표 복사</button>
+    <code>요청 1: 읽기 O(rules/quiz.md), 규칙 O</code>
+  </div>
+</div>
+</body>
+</html>
