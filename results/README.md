@@ -6,6 +6,7 @@
 results/
 ├── README.md        ← 이 파일
 ├── captures/        ← 화면 캡처 (PNG)
+├── outputs/         ← 실습에서 Claude가 만든 결과물 사본 (Markdown)
 └── logs/            ← 요청별 기록 (Markdown)
     └── raw/         ← CLI 원문 로그. 개인 경로가 섞일 수 있어 git에 올리지 않음(.gitignore)
 ```
