@@ -1,6 +1,6 @@
 # results
 
-캡처와 실행 기록을 모으는 폴더입니다. README와 docs의 표 · 그림은 이 폴더의 파일을 가리킵니다.
+캡처와 실행 기록을 모으는 폴더다. README와 docs의 표 · 그림은 이 폴더의 파일을 가리킨다.
 
 ```text
 results/
@@ -20,4 +20,4 @@ results/
 | `04-03-guide-req2-ctrl-o.png` | 04 문서, 안내판 있음 · 요청 2의 `Ctrl+O` 화면 |
 | `05-01-lab-side-by-side.png` | 05 문서, 랩 화면 왼쪽 · 오른쪽 비교 |
 
-캡처를 넣기 전에 [보안 체크리스트](../docs/security-checklist.md)를 확인합니다.
+캡처를 넣기 전에 [보안 체크리스트](../docs/security-checklist.md)를 확인한다.
