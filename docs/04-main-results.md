@@ -51,7 +51,7 @@
 | 도구 호출 | ① Read `rules/preview-summary/rule.md` → ② Search `samples/lesson` → ③ Read `coffee.md` | ① Search `samples/lesson/**/*` (자료도 아직 안 읽음) |
 | 답 | 계획을 말하고 진행 확인 | 계획을 말하고 진행 확인 |
 | 계획 내용 | "자료의 `##` 제목 4개를 이름과 순서 그대로 옮긴다" — **규칙의 첫 기준과 같다** | "핵심 개념, 용어, 흐름, 미리 생각해 볼 질문" + 저장 방식 세 가지 중 고르기 — 규칙과 다른 자기 방식 |
-| 최종 결과 (2차) | [`coffee-예습.md`](../results/outputs/my-work-practice/coffee-예습.md) (1번째 실행의 [`coffee-예습요약.md`](../results/outputs/my-work-practice/coffee-예습요약.md)도 같은 형식) | [`coffee-예습-요약.md`](../results/outputs/my-work-practice-no-guide/coffee-예습-요약.md) |
+| 최종 결과 (2차) | [`coffee-예습.md`](../results/outputs/guide/coffee-예습.md) (1번째 실행의 [`coffee-예습요약.md`](../results/outputs/guide/coffee-예습요약.md)도 같은 형식) | [`coffee-예습-요약.md`](../results/outputs/no-guide/coffee-예습-요약.md) |
 
 | 규칙 기준 (`rules/preview-summary/rule.md`) | 원본 | 복사본 |
 |---|:---:|:---:|
@@ -145,7 +145,7 @@
 | 도구 호출 | ① Read `rules/quiz/rule.md` → ② Search → ③ Read `coffee.md` | ① Search → ② Read `coffee.md` |
 | 답 | 계획을 말하고 진행 확인 | 계획을 말하고 진행 확인 |
 | 계획 내용 | 객관식 10문항, 보기 ①~④, 문항마다 정답 · 해설, ①~④가 모두 한 번 이상 정답, 오답은 단위 실수 같은 흔한 실수로 — **규칙 기준과 거의 같다** | 개념 4 + 계산 3 + 상황 판단 3, 답은 맨 아래에 모아서, OX로 바꿀지 묻기 — 규칙과 다름 |
-| 최종 결과 (2차) | [`coffee-퀴즈.md`](../results/outputs/my-work-practice/coffee-퀴즈.md) | [`coffee-문제.md`](../results/outputs/my-work-practice-no-guide/coffee-문제.md) (⚠️ 5절: 앞 실험 결과물도 함께 읽음) |
+| 최종 결과 (2차) | [`coffee-퀴즈.md`](../results/outputs/guide/coffee-퀴즈.md) | [`coffee-문제.md`](../results/outputs/no-guide/coffee-문제.md) (⚠️ 5절: 앞 실험 결과물도 함께 읽음) |
 
 | 규칙 기준 (`rules/quiz/rule.md`) | 원본 | 복사본 |
 |---|:---:|:---:|
@@ -304,7 +304,7 @@
 ### 5-4. 어떻게 다룰까
 
 - 생성된 파일은 **실습 폴더에 그대로 둔다.** 결과물을 옮기면 "같은 폴더에 있어서 섞였다"는 상황을 보여 줄 수 없기 때문이다. 대신 읽기 편하도록 **사본**을 [results/outputs/](../results/outputs/README.md)에 모았다.
-- 고백: 원본 04:51 실행의 `coffee-예습요약.md`는 테스트하다가 **eple이 지웠다**(04:55~05:00 사이. 05:00 실행의 Glob 목록에 없다). 그래서 05:00 재실행 때 폴더에 있던 결과물은 `coffee-퀴즈.md` 하나였다. 사람이 중간에 파일을 지운 것도 조건을 바꾼 개입이라 함께 적는다. 지운 파일은 CLI 실행 기록에 남은 Write 내용으로 되살려 [outputs](../results/outputs/my-work-practice/coffee-예습요약.md)에 옮겨 두었다. 되살린 파일도 규칙 형식 그대로였다.
+- 고백: 원본 04:51 실행의 `coffee-예습요약.md`는 테스트하다가 **eple이 지웠다**(04:55~05:00 사이. 05:00 실행의 Glob 목록에 없다). 그래서 05:00 재실행 때 폴더에 있던 결과물은 `coffee-퀴즈.md` 하나였다. 사람이 중간에 파일을 지운 것도 조건을 바꾼 개입이라 함께 적는다. 지운 파일은 CLI 실행 기록에 남은 Write 내용으로 되살려 [outputs](../results/outputs/guide/coffee-예습요약.md)에 옮겨 두었다. 되살린 파일도 규칙 형식 그대로였다.
 - 다음 실험부터는 둘 중 하나로 막는다.
   - 결과물은 자료 폴더 밖(예: `outputs/`)에 저장하라고 요청에 적는다.
   - 실행마다 실습 폴더를 새로 복사한다. 랩의 「실습 폴더 만들기」가 이 일을 맡는다(구조 B).

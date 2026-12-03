@@ -7,10 +7,10 @@
 
 | 폴더 | 요청 | 파일 | 만든 시각 | 규칙 준수 |
 |---|---|---|---|:---:|
-| 원본 (안내판 있음)<br>`my-work-practice/` | 1 예습 (2차 1번째 실행) | [coffee-예습요약.md](my-work-practice/coffee-예습요약.md) | 04:52 | O |
-| 원본 (안내판 있음)<br>`my-work-practice/` | 1 예습 (2차 3번째 실행) | [coffee-예습.md](my-work-practice/coffee-예습.md) | 05:00 | O |
-| 원본 (안내판 있음)<br>`my-work-practice/` | 3 퀴즈 | [coffee-퀴즈.md](my-work-practice/coffee-퀴즈.md) | 04:55 | O |
-| 복사본 (안내판 없음)<br>`my-work-practice-no-guide/` | 1 예습 | [coffee-예습-요약.md](my-work-practice-no-guide/coffee-예습-요약.md) | 05:04 | X |
-| 복사본 (안내판 없음)<br>`my-work-practice-no-guide/` | 3 퀴즈 ⚠️ 앞 결과물도 함께 읽음 | [coffee-문제.md](my-work-practice-no-guide/coffee-문제.md) | 05:09 | X |
+| 원본 (안내판 있음)<br>`guide/` | 1 예습 (2차 1번째 실행) | [coffee-예습요약.md](guide/coffee-예습요약.md) | 04:52 | O |
+| 원본 (안내판 있음)<br>`guide/` | 1 예습 (2차 3번째 실행) | [coffee-예습.md](guide/coffee-예습.md) | 05:00 | O |
+| 원본 (안내판 있음)<br>`guide/` | 3 퀴즈 | [coffee-퀴즈.md](guide/coffee-퀴즈.md) | 04:55 | O |
+| 복사본 (안내판 없음)<br>`no-guide/` | 1 예습 | [coffee-예습-요약.md](no-guide/coffee-예습-요약.md) | 05:04 | X |
+| 복사본 (안내판 없음)<br>`no-guide/` | 3 퀴즈 ⚠️ 앞 결과물도 함께 읽음 | [coffee-문제.md](no-guide/coffee-문제.md) | 05:09 | X |
 
 내용은 모두 가상 강의 자료(`coffee.md`)를 바탕으로 만든 것이다.

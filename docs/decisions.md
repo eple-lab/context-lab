@@ -20,6 +20,9 @@
 | 2026-12-02 | PRD 확정: 업무 3개(예습 요약 · 커밋 메시지 · 퀴즈), 요청 3+1, CLI 대화형으로 제출 기록, 노트북 평가 기준으로 자체 평가 | 세부 결정 12개는 PRD 10절 | [PRD](prd.md) |
 | 2026-12-03 | 요청 1 · 3이 생성한 결과물 파일은 실습 폴더 `samples/lesson/`에 그대로 두고, 읽기 편한 사본을 `results/outputs/`에 둔다(테스트 중 지운 1개는 CLI 기록으로 되살림). 다음 실험부터는 결과물을 자료 폴더 밖에 두거나 실행마다 폴더를 새로 복사한다 | 앞 실험 결과물을 복사본이 다음 요청에서 자료로 읽었다. 옮기면 오염 상황을 보여 줄 수 없다 | [04](04-main-results.md) |
 | 2026-12-03 | 복사본에서 `/memory`는 목록만 보고 `Esc`로 닫는다. 판정은 `/context all`로 하고, 랩의 폴더 만들기에 복사본 `CLAUDE.md` 경고를 넣는다 | `/memory`에서 프로젝트 메모리를 고르면 빈 `CLAUDE.md`가 생겨 복사본 조건이 흐려졌다 | [01](01-setup-troubles.md) |
+| 2026-12-03 | 할 일 규칙 6번째 줄을 고쳐 끝줄 어긋남을 바로잡는다 (`참고:` 한 줄 자리 지정) | 원본 요청 2에서 확인 질문 뒤 설명이 두 번 재현됐고, 개인 지시를 빼도 남아 규칙 문장의 문제로 봤다 | [04](04-main-results.md#6-어긋난-요청-고치기와-재시험) |
+| 2026-12-03 | 제출용 README는 교안대로 `practice/my-work-practice/README.md`에 둔다. 랩이 템플릿을 실습 폴더로 복사할 때는 이 README를 빼고 복사한다 | README에 결과 요약이 있어, 실습 폴더에 들어가면 Claude가 읽고 실험이 오염될 수 있다 | [제출 README](../practice/my-work-practice/README.md) |
+| 2026-12-03 | 결과물 사본 폴더 이름을 `results/outputs/guide/` · `no-guide/`로 한다 | 교안이 올리지 말라고 한 복사본 폴더(`my-work-practice-no-guide`)와 이름이 같아 오해받을 수 있다 | [outputs](../results/outputs/README.md) |
 
 ## 아직 정하지 않은 것
 

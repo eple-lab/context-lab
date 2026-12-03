@@ -8,8 +8,6 @@ node_modules/
 # 랩이 만드는 실습 폴더 복사본 (저장소 밖에 만들지만 혹시 안에 생기면 제외)
 practice-runs/
 *-no-guide/
-# 단, 결과물 사본 폴더는 올린다
-!results/outputs/my-work-practice-no-guide/
 
 # 실행 기록 중 원문 로그(개인 경로가 섞일 수 있어 검토 후 따로 옮긴다)
 results/logs/raw/
